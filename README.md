@@ -1,422 +1,92 @@
-<div align="center">
-
-# 🎨 Fleasion Modpack for Rivals
-
-**A drag-and-drop config pack for [Fleasion](https://github.com/fleasion/Fleasion) — swap sounds, skins, skyboxes, wraps, and textures in Roblox Rivals.**
-
-[![Made for Fleasion](https://img.shields.io/badge/made%20for-Fleasion-6f42c1)](https://github.com/fleasion/Fleasion)
-[![Game](https://img.shields.io/badge/game-Rivals-blue)]()
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)]()
-
-</div>
-
----
-
-## 🖼️ Texture Pack
-
-Click on the texture you want to download.
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-<a href="texture/3-f%20textures.json"><img src="preview/3-f%20textures.png" width="320"/></a><br/>
-<sub><b>3-F Textures</b></sub>
-</td>
-<td align="center" width="50%">
-<a href="texture/DETERMINATION%20textures.json"><img src="preview/DETERMINATION%20textures.png" width="320"/></a><br/>
-<sub><b>DETERMINATION Textures</b></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="texture/Gray%20arena%20textures.json"><img src="preview/gray%20arena%20textures.png" width="320"/></a><br/>
-<sub><b>Gray Arena Textures</b></sub>
-</td>
-<td align="center">
-<a href="texture/hella%20expensive%20wall%20textures.json"><img src="preview/hella%20expensive%20wall%20textures.png" width="320"/></a><br/>
-<sub><b>Hella Expensive Wall Textures</b></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="texture/Minecraft%20textures.json"><img src="preview/minecraft%20textures.png" width="320"/></a><br/>
-<sub><b>Minecraft Textures</b></sub>
-</td>
-<td align="center">
-<a href="texture/Mirc's%20textures.json"><img src="preview/mirc's%20textures.png" width="320"/></a><br/>
-<sub><b>Mirc's Textures</b></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="texture/no%20textures.json"><img src="preview/no%20textures.png" width="320"/></a><br/>
-<sub><b>No Textures</b></sub>
-</td>
-<td align="center">
-<a href="texture/scribble%20textures.json"><img src="preview/scrible%20textures.png" width="320"/></a><br/>
-<sub><b>Scribble Textures</b></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="texture/teal%20pattern%20arena%20textures.json"><img src="preview/teal%20pattern%20textures.png" width="320"/></a><br/>
-<sub><b>Teal Pattern Arena Textures</b></sub>
-</td>
-<td align="center">
-<a href="texture/Tism%20textures.json"><img src="preview/trism%20textures(pack).png" width="320"/></a><br/>
-<sub><b>Tism Textures (Pack)</b></sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## ☁️ Skyboxes
-
-Click on the sky you want to download.
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-<a href="sky/heaven.json"><img src="preview/heaven%20sky.png" width="320"/></a><br/>
-<sub><b>Heaven</b></sub>
-</td>
-<td align="center" width="50%">
-<a href="sky/pink%20sky.json"><img src="preview/pink%20sky.png" width="320"/></a><br/>
-<sub><b>Pink Sky</b></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="sky/Custom%20sky.json"><img src="preview/custom%20sky.png" width="320"/></a><br/>
-<sub><b>Custom Sky</b></sub>
-</td>
-<td align="center">
-<a href="sky/realistic%20sky.json"><img src="preview/realistic%20sky.png" width="320"/></a><br/>
-<sub><b>Realistic Sky</b></sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="sky/cloudly%20sky.json"><img src="preview/cloudy%20sky.png" width="320"/></a><br/>
-<sub><b>Cloudy Sky</b></sub>
-</td>
-<td align="center">
-<a href="sky/Junglesky.json"><img src="preview/jungle%20sky.png" width="320"/></a><br/>
-<sub><b>Jungle Sky</b></sub>
-</td>
-</tr>
-</table>
-
-</div>
-
-
----
-
-## 🔫 Weapon Skins
-
-Click a weapon category to expand it — every skin in that category shows as a clickable thumbnail. Click any thumbnail to open its config file.
-
-<details>
-<summary><b>🔫 Primary</b></summary>
-
-
-  ### Assult Rifle
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Assult%20Rifle/Aug%20On%20Default%20with%20more%20skins.json"><img src="preview/AUG_Icon.webp" width="120"/></a><br/>
-  <sub>Aug On Default with more skins</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Assult%20Rifle/Gingerbread%20Aug%20over%20Aug.json"><img src="preview/GingerbreadAUG_Icon.webp" width="120"/></a><br/>
-  <sub>Gingerbread Aug over Aug</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Assult%20Rifle/Tommy%20On%20Default.json"><img src="preview/TommyGun_Icon.webp" width="120"/></a><br/>
-  <sub>Tommy On Default</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Assult%20Rifle/ak-47.json"><img src="preview/AK-47_Icon.webp" width="120"/></a><br/>
-  <sub>ak-47</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Assult%20Rifle/akey-47.json"><img src="preview/AKEY-47_Icon.webp" width="120"/></a><br/>
-  <sub>akey-47</sub>
-  </td>
-
-  </tr>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Assult%20Rifle/boneclaw%20assault%20rifle.json"><img src="preview/BoneclawRifle_Icon.webp" width="120"/></a><br/>
-  <sub>boneclaw assault rifle</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Assult%20Rifle/pearl%20rifle.json"><img src="preview/PearlRifle_Icon.webp" width="120"/></a><br/>
-  <sub>pearl rifle</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-  ### Bow
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Bow/Batbow.json"><img src="preview/BatBow_Icon.webp" width="120"/></a><br/>
-  <sub>Batbow</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Bow/DreamBow.json"><img src="preview/DreamBow_Icon.webp" width="120"/></a><br/>
-  <sub>DreamBow</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Bow/frostbite%20bow.json"><img src="preview/FrostbiteBow_Icon.webp" width="120"/></a><br/>
-  <sub>frostbite bow</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Bow/keybow.json"><img src="preview/KeyBow_Icon.webp" width="120"/></a><br/>
-  <sub>keybow</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-
-  ### Burst Rifle
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Burst%20Rifle/Pixel%20Burst.json"><img src="preview/PixelBurst_Icon.webp" width="120"/></a><br/>
-  <sub>Pixel Burst</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Burst%20Rifle/keyst.json"><img src="preview/KeystRifle_Icon.webp" width="120"/></a><br/>
-  <sub>keyst</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-  ### Crossbow
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Crossbow/arch%20crossbow%20%28No%20vfx%20I%20think%29.json"><img src="preview/ArchCrossbow_Icon.webp" width="120"/></a><br/>
-  <sub>arch crossbow (No vfx I think)</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-  ### Minigun
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Minigun/Fighter%20Jet.json"><img src="preview/FighterJet_Icon.webp" width="120"/></a><br/>
-  <sub>Fighter Jet</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-
-  ### Paintball
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Paintball/Snowball.json"><img src="preview/SnowballGun_Icon.webp" width="120"/></a><br/>
-  <sub>Snowball</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-
-  ### RPG
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/RPG/RPKEY.json"><img src="preview/RPKEY_Icon.webp" width="120"/></a><br/>
-  <sub>RPKEY</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-  ### Shotgun
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Shotgun/Baloonshotgun.json"><img src="preview/BalloonShotgun_Icon.webp" width="120"/></a><br/>
-  <sub>Baloonshotgun</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-  ### Sniper
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Sniper/Event%20Horizon%20Sniper.json"><img src="preview/EventHorizon_Icon.webp" width="120"/></a><br/>
-  <sub>Event Horizon Sniper</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Sniper/Keyper.json"><img src="preview/Keyper_Icon.webp" width="120"/></a><br/>
-  <sub>Keyper</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Sniper/eye%20thing%20sniper.json"><img src="preview/EyethingSniper_Icon.webp" width="120"/></a><br/>
-  <sub>eye thing sniper</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Sniper/kraken%20sniper.json"><img src="preview/KrakenSniper_Icon.webp" width="120"/></a><br/>
-  <sub>kraken sniper</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/primary/Sniper/pixel%20sniper.json"><img src="preview/PixelSniper_Icon.webp" width="120"/></a><br/>
-  <sub>pixel sniper</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-
-</details>
-
-<details>
-<summary><b>🔪 Secondary</b></summary>
-
-
-  ### Daggers
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/Secondary/Daggers/Bat%20dagger.json"><img src="preview/BatDaggers_Icon.webp" width="120"/></a><br/>
-  <sub>Bat dagger</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/Secondary/Daggers/Daggers%20to%20Crystal%20Daggers.json"><img src="preview/CrystalDaggers_Icon.webp" width="120"/></a><br/>
-  <sub>Daggers to Crystal Daggers</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/Secondary/Daggers/aces%20maybe.json"><img src="preview/Aces_Icon.webp" width="120"/></a><br/>
-  <sub>aces maybe</sub>
-  </td>
-
-  <td align="center" width="20%">
-  <a href="skins/Secondary/Daggers/keynais.json"><img src="preview/Keynais_Icon.webp" width="120"/></a><br/>
-  <sub>keynais</sub>
-  </td>
-
-  </tr>
-  </table>
-  </div>
-
-
-
-  ### Energy pistols
-
-
-  <div align="center">
-
-  <table>
-  <tr>
-
-  <td align="center" width="20%">
-  <a href="skins/Secondary/Energy%20pistols/Void%20Pistols.json"><img src="preview/VoidPistols_Icon.webp" width="120"/></a><br/>
+-- Custom skybox for Rivals (client-side, only you see it)
+-- 1) Put your image in Delta's "workspace" folder and name it: sky_bk.png
+--    (or upload it to Roblox as a Decal and paste the ID in USE_ASSET_ID)
+--    (or set IMAGE_URL below so it downloads by itself)
+-- 2) Run this script in Delta, or host it and use:
+--    loadstring(game:HttpGet("YOUR_RAW_LINK"))()
+
+local USE_ASSET_ID = nil        -- e.g. "rbxassetid://1234567890"  (leave nil to use the file)
+local FILE_NAME    = "sky_bk.png"
+
+-- Optional: separate image per face. Leave as nil to reuse the main image on every side.
+local FACES = {
+    Bk = nil, Ft = nil, Lf = nil, Rt = nil, Up = nil, Dn = nil,
+}
+
+local REMOVE_ATMOSPHERE = true  -- removes haze that can wash out the sky
+local REMOVE_CLOUDS     = true
+
+local Lighting = game:GetService("Lighting")
+
+-- Optional: direct link to the PNG (e.g. GitHub raw link). If set, the image downloads automatically.
+local IMAGE_URL = "https://raw.githubusercontent.com/hectorshabaana-stack/Lynx4-/refs/heads/main/sky_bk.png"
+
+local function getTexture()
+    if USE_ASSET_ID then return USE_ASSET_ID end
+    if IMAGE_URL and writefile and not isfile(FILE_NAME) then
+        local ok, data = pcall(game.HttpGet, game, IMAGE_URL)
+        if ok and data then writefile(FILE_NAME, data) end
+    end
+    if not (isfile and isfile(FILE_NAME)) then
+        warn("[Skybox] " .. FILE_NAME .. " not found in Delta workspace folder")
+        return nil
+    end
+    return getcustomasset(FILE_NAME)
+end
+
+local mainTex = getTexture()
+if not mainTex then return end
+
+local function faceTex(face)
+    local f = FACES[face]
+    if not f then return mainTex end
+    if f:find("rbxassetid://") then return f end
+    return getcustomasset(f)
+end
+
+local applying = false
+local function applySky()
+    if applying then return end
+    applying = true
+
+    for _, obj in ipairs(Lighting:GetChildren()) do
+        if obj:IsA("Sky") and obj.Name ~= "CustomSky"
+            or (REMOVE_ATMOSPHERE and obj:IsA("Atmosphere")) then
+            obj:Destroy()
+        end
+    end
+    if REMOVE_CLOUDS then
+        local terrainClouds = workspace.Terrain:FindFirstChildOfClass("Clouds")
+        if terrainClouds then terrainClouds:Destroy() end
+    end
+
+    local sky = Lighting:FindFirstChild("CustomSky") or Instance.new("Sky")
+    sky.Name = "CustomSky"
+    sky.SkyboxBk = faceTex("Bk")
+    sky.SkyboxFt = faceTex("Ft")
+    sky.SkyboxLf = faceTex("Lf")
+    sky.SkyboxRt = faceTex("Rt")
+    sky.SkyboxUp = faceTex("Up")
+    sky.SkyboxDn = faceTex("Dn")
+    sky.CelestialBodiesShown = false
+    sky.Parent = Lighting
+
+    applying = false
+end
+
+applySky()
+
+-- Re-apply when the game swaps maps / resets lighting
+Lighting.ChildAdded:Connect(function(child)
+    if child:IsA("Sky") and child.Name ~= "CustomSky"
+        or (REMOVE_ATMOSPHERE and child:IsA("Atmosphere")) then
+        task.wait()
+        applySky()
+    end
+end)
+
+print("[Skybox] Custom sky applied")
+%20Pistols.json"><img src="preview/VoidPistols_Icon.webp" width="120"/></a><br/>
   <sub>Void Pistols</sub>
   </td>
 
